@@ -1,39 +1,46 @@
 # Controle de Estoque | C
 
-Programa de terminal para cadastrar produtos, consultar o saldo e registrar entradas e saídas de estoque. Cada produto tem um código único, um nome e uma quantidade.
+## Objetivo
 
-## Funcionalidades
+Praticar estruturas, vetores, funções e validação de dados simulando a gestão de estoque em um programa de terminal.
 
-| Opção | Ação |
-| --- | --- |
-| 1 | Cadastrar um produto com código, nome e quantidade inicial. |
-| 2 | Consultar um produto pelo código. |
-| 3 | Registrar uma entrada e atualizar o saldo. |
-| 4 | Registrar uma saída, desde que haja saldo suficiente. |
-| 5 | Listar os produtos cadastrados. |
-| 0 | Encerrar o programa. |
+## Funcionalidades e escopo
 
-O programa aceita até 50 produtos. Os dados ficam na memória e são apagados ao fechar o programa.
+- Cadastrar produtos com código único, nome e quantidade inicial.
+- Consultar pelo código e listar os produtos.
+- Registrar entradas e saídas com atualização de saldo e verificação de quantidade disponível.
+- Manter até 50 produtos em memória; os registros não persistem após encerrar.
 
-## Como executar no Windows
+## Tecnologias
 
-Com o GCC instalado, abra o terminal na pasta que contém o arquivo [`controle_estoque.c`](controle_estoque.c) e execute:
+Linguagem C, compilador GCC, interface de linha de comando.
+
+## Como executar
+
+Com o GCC instalado, abra o terminal na pasta do projeto. No Windows (PowerShell):
 
 ```powershell
 gcc -std=c11 -Wall -Wextra controle_estoque.c -o controle_estoque.exe
 .\controle_estoque.exe
 ```
 
-## Exemplo de uso
+No Linux ou macOS com GCC:
 
-1. Cadastre o produto `101`, com o nome `Cabo USB` e saldo inicial de `10`.
-2. Registre uma entrada de `5` unidades. O saldo passa para `15`.
-3. Registre uma saída de `3` unidades. O saldo passa para `12`.
-4. Tente retirar `13` unidades. O programa informa que o saldo é insuficiente e mantém as `12` unidades.
+```bash
+gcc -std=c11 -Wall -Wextra controle_estoque.c -o controle_estoque
+./controle_estoque
+```
 
-## Conceitos praticados
+Exemplo: cadastre um produto com 10 unidades, registre a entrada de 5 e a saída de 3. O saldo esperado é 12. Uma tentativa de retirada acima do saldo deve ser rejeitada.
 
-- `struct` e vetores para organizar os produtos.
-- Funções e ponteiros para consultar e atualizar os registros.
-- `switch` e `do...while` para controlar o menu.
-- Busca por código e validação de saldo.
+## Capturas de tela
+
+Captura sugerida: menu, cadastro e consulta de saldo após movimentações fictícias. Ainda não anexada.
+
+## Status
+
+Exercício acadêmico publicado; código-fonte disponível. Não é o sistema Flash Stock.
+
+## Autoria
+
+Responsável pelo repositório: [Caio Lucius](https://github.com/caioluciusofc). Projeto de estudo acadêmico.
